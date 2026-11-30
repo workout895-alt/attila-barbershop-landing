@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Attila — барбершоп в Алматы. Мужские и детские стрижки, моделирование бороды, чистка лица. Цены и фото из 2ГИС.">
+  <meta name="theme-color" content="#0b0c0d">
+  <title>Attila — барбершоп в Алматы</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.4-4A8 8 0 1 1 20 11.5Z"/><path d="M8.5 8.5c.5 3 2 5 5 5.8l1.1-1.7 2 .8c-.4 2.4-2 3.7-4.2 3.3"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Attila — на главную">
+        <span class="brand-mark">A</span>
+        <span class="brand-copy"><strong>ATTILA</strong><small>BARBERSHOP · АЛМАТЫ</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
+        <a href="#services">Услуги и цены</a>
+        <a href="#works">Работы</a>
+        <a href="#about">О барбершопе</a>
+        <a href="#contacts">Контакты</a>
+        <a class="button button-small button-outline mobile-nav-cta" href="https://wa.me/77711541629" target="_blank" rel="noopener">Записаться</a>
+      </nav>
+
+      <a class="button button-small header-cta" href="https://wa.me/77711541629" target="_blank" rel="noopener">
+        Записаться <svg class="icon"><use href="#icon-arrow-up-right"></use></svg>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+        <svg class="icon icon-menu"><use href="#icon-menu"></use></svg>
+        <svg class="icon icon-close"><use href="#icon-close"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Барбершоп в Алматы</p>
+          <h1>Стрижка,<br>которая <em>говорит</em><br>за вас.</h1>
+          <p class="hero-description">Мужские и детские стрижки, моделирование бороды и уход за лицом. В цокольном этаже ЖК «12 месяцев», по предварительной записи.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://wa.me/77711541629?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Attila." target="_blank" rel="noopener">
+              <svg class="icon"><use href="#icon-chat"></use></svg> Записаться в WhatsApp
+            </a>
+            <a class="text-link" href="#services">Смотреть прайс <svg class="icon"><use href="#icon-arrow-right"></use></svg></a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <svg class="icon"><use href="#icon-clock"></use></svg>
+              <span><small>Каждый день</small>08:00 — 01:00</span>
+            </div>
+            <div class="hero-meta-item">
+              <svg class="icon"><use href="#icon-pin"></use></svg>
+              <span><small>Алматы</small>Муратбаева, 14/1</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-wrap">
+            <img class="hero-image" src="assets/hero.jpg" alt="Мужская стрижка в барбершопе Attila" width="1440" height="1920" fetchpriority="high">
+            <div class="hero-image-shade"></div>
+            <span class="hero-side-label">ATTILA / BARBERSHOP</span>
+            <div class="hero-image-caption">
+              <span class="caption-line"></span>
+              <p>Твой стиль.<br><strong>Наша работа.</strong></p>
+            </div>
+          </div>
+          <div class="hero-rating">
+            <span class="rating-stars" aria-label="5 звёзд">★★★★★</span>
+            <strong>5,0</strong>
+            <span>в 2ГИС</span>
+          </div>
+          <span class="hero-index">01</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-strip" aria-label="Краткая информация">
+      <div class="container info-strip-grid">
+        <div><svg class="icon"><use href="#icon-clock"></use></svg><span>Ежедневно<br><strong>08:00 — 01:00</strong></span></div>
+        <div><svg class="icon"><use href="#icon-chat"></use></svg><span>Запись<br><strong>через WhatsApp</strong></span></div>
+        <div><svg class="icon"><use href="#icon-card"></use></svg><span>Оплата<br><strong>картой, наличными, QR</strong></span></div>
+        <div><svg class="icon"><use href="#icon-pin"></use></svg><span>Рядом с домом<br><strong>ЖК «12 месяцев»</strong></span></div>
+      </div>
+    </section>
+
+    <section class="section prices-section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> Услуги и цены</p>
+            <h2>Меньше слов.<br><em>Больше стиля.</em></h2>
+          </div>
+          <p class="section-intro">Актуальный прайс из меню Attila на 2ГИС. Выберите услугу — и запишитесь напрямую в WhatsApp.</p>
+        </div>
+
+        <div class="price-toolbar reveal">
+          <div class="filter-tabs" role="group" aria-label="Фильтр услуг">
+            <button class="filter-tab is-active" type="button" data-filter="all" aria-pressed="true">Все услуги</button>
+            <button class="filter-tab" type="button" data-filter="hair" aria-pressed="false">Стрижки</button>
+            <button class="filter-tab" type="button" data-filter="care" aria-pressed="false">Борода и лицо</button>
+            <button class="filter-tab" type="button" data-filter="extra" aria-pressed="false">Доп. услуги</button>
+          </div>
+          <label class="search-field">
+            <svg class="icon"><use href="#icon-search"></use></svg>
+            <span class="visually-hidden">Найти услугу</span>
+            <input id="serviceSearch" type="search" placeholder="Найти услугу" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="price-grid reveal" id="priceGrid" data-filter="all">
+          <div class="price-group price-group-hair" data-group="hair">
+            <div class="price-group-heading"><span>01</span><h3>Стрижки</h3></div>
+
+            <article class="service-row" data-category="hair" data-search="мужская стрижка">
+              <div class="service-name"><h4>Мужская стрижка</h4></div>
+              <div class="service-price"><span>5 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Мужская стрижка" aria-label="Записаться на мужскую стрижку"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+            </article>
+
+            <article class="service-row" data-category="hair" data-search="стрижка борода комплекс удаление воском маска">
+              <div class="service-name"><h4>Стрижка + борода</h4><p>Комплекс · удаление воском и маска в подарок</p></div>
+              <div class="service-price"><span>7 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Стрижка + борода" aria-label="Записаться на комплекс стрижка и борода"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+            </article>
+
+            <article class="service-row" data-category="hair" data-search="детская стрижка">
+              <div class="service-name"><h4>Детская стрижка</h4></div>
+              <div class="service-price"><span>3 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Детская стрижка" aria-label="Записаться на детскую стрижку"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+            </article>
+
+            <article class="service-row" data-category="hair" data-search="студентам студенческая стрижка">
+              <div class="service-name"><h4>Студентам</h4></div>
+              <div class="service-price"><span>4 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Стрижка студентам" aria-label="Записаться на стрижку для студентов"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+            </article>
+
+            <article class="service-row" data-category="hair" data-search="стрижка ножницами">
+              <div class="service-name"><h4>Стрижка ножницами</h4></div>
+              <div class="service-price"><span>5 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Стрижка ножницами" aria-label="Записаться на стрижку ножницами"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+            </article>
+
+            <article class="service-row" data-category="hair" data-search="стрижка под машинку машинкой">
+              <div class="service-name"><h4>Стрижка под машинку</h4></div>
+              <div class="service-price"><span>2 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Стрижка под машинку" aria-label="Записаться на стрижку под машинку"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+            </article>
+
+            <article class="service-row" data-category="hair" data-search="отец и сын">
+              <div class="service-name"><h4>Отец и сын</h4></div>
+              <div class="service-price"><span>6 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Отец и сын" aria-label="Записаться на услугу отец и сын"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+            </article>
+          </div>
+
+          <div class="price-right-column">
+            <div class="price-group price-group-care" data-group="care">
+              <div class="price-group-heading"><span>02</span><h3>Борода и лицо</h3></div>
+
+              <article class="service-row" data-category="care" data-search="моделирование бороды борода">
+                <div class="service-name"><h4>Моделирование бороды</h4></div>
+                <div class="service-price"><span>2 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Моделирование бороды" aria-label="Записаться на моделирование бороды"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+
+              <article class="service-row" data-category="care" data-search="тонировка камуфляж седины">
+                <div class="service-name"><h4>Тонировка</h4><p>«Камуфляж седины»</p></div>
+                <div class="service-price"><span>3 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Тонировка «Камуфляж седины»" aria-label="Записаться на тонировку камуфляж седины"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+
+              <article class="service-row" data-category="care" data-search="чистка лица vip комплекс скраб черная маска глиняная маска воск уши нос">
+                <div class="service-name"><h4>Чистка лица VIP</h4><p>Комплекс · скраб, чёрная и глиняная маски, воск ушей и носа в подарок</p></div>
+                <div class="service-price"><span>4 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Чистка лица VIP" aria-label="Записаться на чистку лица VIP"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+            </div>
+
+            <div class="price-group price-group-extra" data-group="extra">
+              <div class="price-group-heading"><span>03</span><h3>Доп. услуги</h3></div>
+
+              <article class="service-row" data-category="extra" data-search="окантовка">
+                <div class="service-name"><h4>Окантовка</h4></div>
+                <div class="service-price"><span>1 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Окантовка" aria-label="Записаться на окантовку"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+
+              <article class="service-row" data-category="extra" data-search="мытье головы">
+                <div class="service-name"><h4>Мытьё головы</h4></div>
+                <div class="service-price"><span>1 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Мытьё головы" aria-label="Записаться на мытьё головы"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+
+              <article class="service-row" data-category="extra" data-search="укладка">
+                <div class="service-name"><h4>Укладка</h4></div>
+                <div class="service-price"><span>1 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Укладка" aria-label="Записаться на укладку"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+
+              <article class="service-row" data-category="extra" data-search="рисунок">
+                <div class="service-name"><h4>Рисунок</h4></div>
+                <div class="service-price"><span>1 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Рисунок" aria-label="Записаться на рисунок"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+
+              <article class="service-row" data-category="extra" data-search="удаление воском каждая зона">
+                <div class="service-name"><h4>Удаление воском</h4><p>Каждая зона</p></div>
+                <div class="service-price"><span>1 000 <small>₸</small></span><a href="https://wa.me/77711541629" target="_blank" rel="noopener" data-service="Удаление воском" aria-label="Записаться на удаление воском"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a></div>
+              </article>
+            </div>
+          </div>
+
+          <p class="no-results" id="noResults" hidden>Ничего не нашли. Попробуйте изменить запрос.</p>
+        </div>
+
+        <div class="source-price reveal">
+          <img src="assets/price-list-source.jpg" alt="Оригинальный прайс-лист Attila из 2ГИС" width="1032" height="1523" loading="lazy">
+          <div>
+            <p class="eyebrow"><span></span> Проверить по оригиналу</p>
+            <h3>Прайс прямо из меню 2ГИС</h3>
+            <p>Все названия и цены на странице приведены по фотографии прайса, опубликованной владельцем Attila.</p>
+            <button class="text-link text-button" type="button" data-lightbox="price">Открыть изображение <svg class="icon"><use href="#icon-arrow-up-right"></use></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works-section" id="works">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> Галерея</p>
+            <h2>Работы<br>и <em>атмосфера.</em></h2>
+          </div>
+          <p class="section-intro">Реальные фотографии Attila из галереи 2ГИС: стрижки, борода, интерьер и вход в барбершоп.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button class="gallery-item gallery-item-large" type="button" data-lightbox="gallery" data-index="0" aria-label="Открыть фото: мужская стрижка">
+            <img src="assets/work-fade.jpg" alt="Мужская стрижка с плавным переходом" width="1440" height="1920" loading="lazy">
+            <span class="gallery-overlay"><small>01</small><strong>Мужская стрижка</strong><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="gallery" data-index="1" aria-label="Открыть фото: детская стрижка">
+            <img src="assets/work-kids.jpg" alt="Детская стрижка в барбершопе Attila" width="1440" height="1920" loading="lazy">
+            <span class="gallery-overlay"><small>02</small><strong>Детская стрижка</strong><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="gallery" data-index="2" aria-label="Открыть фото: борода">
+            <img src="assets/work-beard.jpg" alt="Клиент с оформленной бородой" width="1440" height="1920" loading="lazy">
+            <span class="gallery-overlay"><small>03</small><strong>Борода</strong><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="gallery" data-index="3" aria-label="Открыть фото: интерьер">
+            <img src="assets/interior.jpg" alt="Интерьер барбершопа Attila" width="1440" height="1920" loading="lazy">
+            <span class="gallery-overlay"><small>04</small><strong>Интерьер</strong><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="gallery" data-index="4" aria-label="Открыть фото: клиент в барбершопе">
+            <img src="assets/client.jpg" alt="Клиент в кресле барбершопа Attila" width="1440" height="1920" loading="lazy">
+            <span class="gallery-overlay"><small>05</small><strong>В Attila</strong><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="gallery" data-index="5" aria-label="Открыть фото: фасад">
+            <img src="assets/exterior.jpg" alt="Фасад здания с барбершопом Attila" width="1440" height="1920" loading="lazy">
+            <span class="gallery-overlay"><small>06</small><strong>Фасад</strong><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="gallery" data-index="6" aria-label="Открыть фото: работа мастера">
+            <img src="assets/service-cut.jpg" alt="Процесс стрижки в барбершопе Attila" width="1440" height="1920" loading="lazy">
+            <span class="gallery-overlay"><small>07</small><strong>В работе</strong><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></span>
+          </button>
+        </div>
+        <p class="gallery-source">Фотографии: галерея Attila на 2ГИС. Нажмите на фото, чтобы рассмотреть подробнее.</p>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img src="assets/service-cut.jpg" alt="Процесс стрижки в барбершопе Attila" width="1440" height="1920" loading="lazy">
+          <div class="about-note">
+            <svg class="icon"><use href="#icon-pin"></use></svg>
+            <span>ЖК «12 месяцев»<br><strong>цокольный этаж</strong></span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow"><span></span> О барбершопе</p>
+          <h2>Твой район.<br>Твой <em>барбершоп.</em></h2>
+          <p class="about-lead">Attila — барбершоп на улице Муратбаева. Здесь делают стрижки, моделируют бороду и ухаживают за лицом.</p>
+          <p>Приходите по предварительной записи. Оплатить можно картой, наличными, через банк или по QR-коду.</p>
+
+          <div class="about-features">
+            <div><span>01</span><p><strong>Рядом с домом</strong>ЖК «12 месяцев», цокольный этаж</p></div>
+            <div><span>02</span><p><strong>Удобное время</strong>Ежедневно с 08:00 до 01:00</p></div>
+            <div><span>03</span><p><strong>Простая запись</strong>Напишите в WhatsApp — согласуем время</p></div>
+          </div>
+
+          <a class="text-link" href="https://2gis.kz/almaty/firm/70000001119264835/tab/menu" target="_blank" rel="noopener">Открыть карточку 2ГИС <svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section review-section">
+      <div class="container">
+        <div class="review-card reveal">
+          <div class="review-rating"><span aria-label="5 звёзд">★★★★★</span><small>Отзыв из 2ГИС</small></div>
+          <blockquote>«Наконец то открылся новый барбершоп рядом всё понравилось Рахмет братка»</blockquote>
+          <div class="review-author"><span>АА</span><p><strong>Алишер Алишер</strong><small>23 ноября 2026</small></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacts-section" id="contacts">
+      <div class="container contacts-grid">
+        <div class="contacts-copy reveal">
+          <p class="eyebrow"><span></span> Контакты</p>
+          <h2>Увидимся<br><em>в Attila.</em></h2>
+          <p class="section-intro">Напишите в WhatsApp, чтобы выбрать удобное время и уточнить детали визита.</p>
+
+          <div class="contact-list">
+            <a href="https://2gis.kz/almaty/firm/70000001119264835/tab/menu" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#icon-pin"></use></svg>
+              <span><small>Адрес</small>Алматы, улица Муратбаева, 14/1<br>ЖК «12 месяцев», цокольный этаж</span>
+              <svg class="icon contact-arrow"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+            <div>
+              <svg class="icon"><use href="#icon-clock"></use></svg>
+              <span><small>Часы работы</small>Ежедневно, 08:00 — 01:00<br>по предварительной записи</span>
+            </div>
+            <a href="tel:+77711541629">
+              <svg class="icon"><use href="#icon-chat"></use></svg>
+              <span><small>Телефон и WhatsApp</small>+7 771 154 16 29</span>
+              <svg class="icon contact-arrow"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+          </div>
+
+          <a class="button button-primary" href="https://wa.me/77711541629?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Attila." target="_blank" rel="noopener">
+            <svg class="icon"><use href="#icon-chat"></use></svg> Записаться в WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-visual reveal">
+          <img src="assets/entrance.jpg" alt="Вход в барбершоп Attila" width="1440" height="1920" loading="lazy">
+          <div class="contact-map-label">
+            <span class="map-dot"></span>
+            <div><strong>ATTILA</strong><small>Муратбаева, 14/1</small></div>
+            <a href="https://2gis.kz/almaty/firm/70000001119264835/tab/menu" target="_blank" rel="noopener" aria-label="Открыть Attila в 2ГИС"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand" href="#top" aria-label="Attila — наверх">
+        <span class="brand-mark">A</span>
+        <span class="brand-copy"><strong>ATTILA</strong><small>BARBERSHOP · АЛМАТЫ</small></span>
+      </a>
+      <nav aria-label="Навигация в подвале">
+        <a href="#services">Услуги и цены</a>
+        <a href="#works">Работы</a>
+        <a href="#about">О барбершопе</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="footer-phone" href="tel:+77711541629">+7 771 154 16 29</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Attila Barbershop</span>
+      <span>Прототип лендинга · данные и фото из 2ГИС</span>
+      <a href="https://2gis.kz/almaty/firm/70000001119264835/tab/menu" target="_blank" rel="noopener">Источник <svg class="icon"><use href="#icon-arrow-up-right"></use></svg></a>
+    </div>
+  </footer>
+
+  <a class="floating-booking" href="https://wa.me/77711541629" target="_blank" rel="noopener" aria-label="Записаться в WhatsApp">
+    <svg class="icon"><use href="#icon-chat"></use></svg><span>Записаться</span>
+  </a>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxCaption">
+    <button class="lightbox-close" type="button" aria-label="Закрыть"><svg class="icon"><use href="#icon-close"></use></svg></button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="Предыдущее фото"><svg class="icon"><use href="#icon-chevron-left"></use></svg></button>
+    <figure>
+      <img id="lightboxImage" src="" alt="">
+      <figcaption><span id="lightboxCaption"></span><small>Фото: 2ГИС</small></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="Следующее фото"><svg class="icon"><use href="#icon-chevron-right"></use></svg></button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
